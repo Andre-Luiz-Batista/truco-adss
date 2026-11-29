@@ -1,0 +1,26 @@
+flowchart LR
+  H["Jogador humano"]
+  J["Jogador da vez<br/>Pessoa ou bot"]
+  R["Representante da dupla<br/>Pessoa ou bot do assento 1"]
+
+  subgraph S["Sistema · Truco Paulista"]
+    direction TB
+    I(["UC-001 · Iniciar partida"])
+    C(["UC-002 · Jogar uma carta"])
+    A(["UC-003 · Solicitar e responder a aumento"])
+    O(["UC-004 · Decidir mão de onze"])
+    F(["UC-005 · Disputar mão de ferro"])
+  end
+
+  H --- I
+  J --- C
+  J ---|solicita| A
+  A ---|responde| R
+  O ---|dupla com 11| R
+  J --- F
+
+  classDef ator fill:#f0e7d7,stroke:#a18565,color:#30251a,stroke-width:1px
+  classDef caso fill:#fdfcf8,stroke:#456a59,color:#213b30,stroke-width:1.3px
+  class H,J,R ator
+  class I,C,A,O,F caso
+  style S fill:#ecf2eb,stroke:#456a59,stroke-width:1.3px,color:#213b30
