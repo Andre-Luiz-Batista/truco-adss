@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#30201c">
+  <meta name="description" content="Truco paulista em duplas. Jogue no navegador com um parceiro e dois adversários controlados pelo jogo.">
+  <title>Truco Paulista</title>
+  <link rel="stylesheet" href="css/mesa.css">
+  <script type="module" src="js/mesa.mjs"></script>
+</head>
+<body>
+  <div class="pagina">
+    <main class="partida">
+      <div class="madeira">
+        <section class="feltro" aria-label="Mesa de truco">
+          <div class="placar" role="group" aria-label="Placar, partida até 12 pontos">
+            <div><span>Sua dupla</span><strong id="pontos-sua-dupla">0</strong></div>
+            <span class="placar-divisor" aria-hidden="true">:</span>
+            <div><strong id="pontos-adversarios">0</strong><span>Adversários</span></div>
+          </div>
+          <div class="mesa-cabecalho">
+            <span id="tipo-mao">Partida até 12</span>
+            <span id="valor-mao" hidden></span>
+          </div>
+
+          <div class="norte">
+            <div id="assento-2" class="assento"></div>
+            <div id="consulta"></div>
+          </div>
+          <div id="assento-1" class="assento leste"></div>
+          <div id="assento-3" class="assento oeste"></div>
+
+          <div class="centro">
+            <div id="vira" class="vira"></div>
+            <div id="jogadas" class="jogadas" role="group" aria-label="Cartas da rodada"></div>
+          </div>
+
+          <div id="mao" class="area-da-mao" aria-label="Suas cartas"></div>
+          <div class="resultados">
+            <p id="ultima-rodada"></p>
+            <p id="ultima-mao"></p>
+          </div>
+          <section class="acoes">
+            <h2 id="titulo-estado" tabindex="-1">A mesa está pronta</h2>
+            <p id="texto-estado"></p>
+            <p id="mensagem"></p>
+            <div id="acoes"></div>
+            <p id="erro" role="alert" hidden></p>
+          </section>
+        </section>
+      </div>
+      <div id="anuncio" class="somente-leitor" role="status"></div>
+    </main>
+    <noscript><p>Ative o JavaScript para jogar Truco Paulista.</p></noscript>
+  </div>
+</body>
+</html>

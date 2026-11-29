@@ -4,7 +4,7 @@
 
 A partida acontece em uma mesa de quintal brasileira no fim da tarde. A madeira quente enquadra o feltro verde. A luz âmbar e os painéis creme deixam a mesa acolhedora. As cartas em pixel art dão o tom retrô. Use contornos bem marcados, sombras curtas e retratos cartoon com formas simples para acompanhar o baralho.
 
-De Balatro, a referência é a presença das cartas no centro da experiência e a resposta visual ao jogá-las. A identidade do truco vem do quintal, das quatro posições à mesa e dos retratos dos bots, com composição, ilustrações e interface originais.
+A composição segue a vista aérea de uma mesa de cartas. Os parceiros ficam em lados opostos, e cada jogada aparece diante do assento de origem. A referência enviada orienta a distribuição sobre o feltro. A posição dos quatro assentos também pode ser vista no guia da [American Contract Bridge League](https://www.acbl.org/learn/).
 
 ## Paleta inicial
 
@@ -22,10 +22,10 @@ Use uma fonte arredondada para títulos e placar, como Bricolage Grotesque, e um
 
 ## Organização da mesa
 
-- **Topo.** Mostre o placar com os rótulos “Sua dupla” e “Adversários”. Separe “Mão vale 1” de “Pedido de truco · vale 3 se aceito”.
-- **Posições.** A pessoa fica embaixo, o parceiro no alto e os adversários nas laterais. Associe cada carta jogada ao assento de origem. Destaque o assento ativo com contorno e texto, como “Sua vez” ou “[Nome] vai jogar”.
-- **Centro.** Reserve espaço para até quatro cartas jogadas. Ponha a vira em um espaço próprio, com o rótulo “Vira” e a indicação do valor das manilhas. Mostre a rodada atual e preserve o resultado da última mão em um espaço fixo.
-- **Base.** Mostre a mão da pessoa e as ações disponíveis. Em telas estreitas, compacte os retratos e aproxime os assentos laterais da área central. Mantenha as três cartas da pessoa legíveis e selecionáveis juntas.
+- **Topo.** Coloque o placar dentro da moldura, no topo do feltro. Ali também ficam o tipo de mão, a rodada e o valor confirmado. Dispense o título acima da mesa.
+- **Posições.** Na ordem de jogo, o assento 0 fica embaixo, o 1 à direita, o 2 acima e o 3 à esquerda. Os bots têm retrato, nome e um leque de versos que diminui a cada jogada. Coloque o leque à direita dos retratos de Choma e Bia e à esquerda do retrato de Nando. Centralize o retrato sobre o nome e deixe pelo menos 10 px entre o leque e o retrato. As cartas da pessoa identificam o assento inferior.
+- **Centro.** Coloque a vira parcialmente sob o monte central, com valor e naipe legíveis. Disponha as jogadas ao redor desse monte na direção do assento de origem, com espaço entre as cartas jogadas e o monte. As cartas jogadas devem ser maiores que as do monte. Mantenha “Vira” como rótulo de acessibilidade. Preserve a indicação da manilha e o rótulo “Coberta” quando necessário.
+- **Base.** Posicione a mão da pessoa junto à borda inferior. Mantenha os resultados no canto inferior esquerdo e os pedidos e respostas no canto inferior direito, sobre o feltro. Em telas estreitas, use uma faixa abaixo da mão para os resultados e as decisões. Em telas baixas, compacte os espaços e as cartas para manter o placar e as ações no campo de visão.
 
 ## Cartas e bots
 
@@ -38,9 +38,9 @@ Use uma fonte arredondada para títulos e placar, como Bricolage Grotesque, e um
 
 | Estado | Tratamento na interface |
 | --- | --- |
-| Turno da pessoa | Realce a mão da pessoa. Mostre “Pedir truco”, “Pedir seis”, “Pedir nove” ou “Pedir doze” conforme a jogada disponível. |
-| Aumento recebido | Mostre quem pediu, o valor confirmado e o solicitado. Exiba “Aceitar”, “Correr” e, quando disponível, “Pedir [próximo valor]”. |
-| Mão de onze | Durante a decisão da própria dupla, separe as cartas da pessoa das cartas do parceiro com rótulos. Mostre “Jogar por 3” e “Correr · adversários ganham 1”. Retire a consulta ao confirmar a decisão. |
+| Turno da pessoa | Realce a mão da pessoa. No canto inferior direito, mostre “Pedir truco”, “Pedir seis”, “Pedir nove” ou “Pedir doze” conforme a jogada disponível. |
+| Aumento recebido | Identifique quem pediu e o valor solicitado junto aos botões. O valor confirmado permanece no topo. Exiba “Aceitar”, “Correr” e, quando disponível, “Pedir [próximo valor]”. |
+| Mão de onze | Durante a decisão da própria dupla, separe as cartas da pessoa das cartas do parceiro com rótulos. Mostre “Jogar por 3” e “Correr”. Informe ao lado dos botões que a recusa dá um ponto aos adversários. Retire a consulta ao confirmar a decisão. |
 | Mão de ferro | Mantenha a vira pública. Mostre as cartas próprias pelo verso, com rótulos como “Carta da posição 2”. A seleção eleva o verso e mostra apenas “Jogar carta” abaixo dele. Revele a carta quando chegar à mesa. |
 | Resultado | Exiba quem ganhou e quantos pontos marcou, ou “Mão empatada”. No fim da partida, mostre a dupla vencedora, o placar final e “Nova partida”. |
 
